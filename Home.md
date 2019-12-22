@@ -1,3 +1,5 @@
+# Teach yourself R
+
 Welcome to the teach-yourself-r wiki!
 
 _Contributors:_ Zena & Maya Lapp
