@@ -13,6 +13,6 @@ We wanted to choose a widely used open-source programming language. Originally w
 
 ### What's here and how do I use it?
 There are three main sections to this wiki:
-- Suggestions: Our personal suggestions about how to teach yourself to code
-- Resources: A list of freely available resources to learn R and their pros and cons
-- Datasets: A list of datasets we have compiled and questions you could try to answer using them 
+- [Guide](https://github.com/zenalapp/teach-yourself-r/wiki/1.-Guide-to-teaching-yourself-R): Our personal suggestions about how to teach yourself to code
+- [Resources](https://github.com/zenalapp/teach-yourself-r/wiki/2.-Resources): A list of freely available resources to learn R and their pros and cons
+- [Datasets](https://github.com/zenalapp/teach-yourself-r/wiki/3.-Datasets): A list of datasets we have compiled and questions you could try to answer using them 
